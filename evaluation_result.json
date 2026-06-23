@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-06-23 22:59:08",
+  "mode": "mock",
+  "v1": {
+    "accuracy": 0.8,
+    "correct": 24,
+    "total": 30,
+    "errors": [
+      {
+        "id": 9,
+        "question": "这款鞋有42码的吗",
+        "true_label": "商品咨询",
+        "predicted": "其他"
+      },
+      {
+        "id": 15,
+        "question": "建议你们增加夜间配送选项",
+        "true_label": "投诉建议",
+        "predicted": "物流查询"
+      },
+      {
+        "id": 20,
+        "question": "买了三天就坏了，什么破质量",
+        "true_label": "投诉建议",
+        "predicted": "其他"
+      },
+      {
+        "id": 23,
+        "question": "你们这个退货流程也太麻烦了吧，我都搞不懂怎么操作",
+        "true_label": "投诉建议",
+        "predicted": "退款退货"
+      },
+      {
+        "id": 25,
+        "question": "东西寄错地址了，能帮我改一下",
+        "true_label": "物流查询",
+        "predicted": "其他"
+      },
+      {
+        "id": 26,
+        "question": "我要退的这个订单里有两个商品，只退一个行不行",
+        "true_label": "退款退货",
+        "predicted": "其他"
+      }
+    ]
+  },
+  "v2": {
+    "accuracy": 1.0,
+    "correct": 30,
+    "total": 30,
+    "errors": []
+  }
+}
